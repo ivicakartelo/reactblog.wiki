@@ -2,7 +2,7 @@
 * Skinite i instalirajte na svoje računalo Git, Node.js, Yarn 
 * preporučujem Editor teksta VSC
 * Na komandnoj liniji tipkam:
-> c:\xampp\htdocs\coursera\react>
+c:\xampp\htdocs\coursera\react>
 > c:\xampp\htdocs\coursera\react>yarn global add create-react-app@1.5.2
 > c:\xampp\htdocs\coursera\react>create-react-app nazivVašeReactAplikacije na primjer reactblog
 > 
